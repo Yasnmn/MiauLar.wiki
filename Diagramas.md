@@ -1,4 +1,4 @@
-#  Diagrama de Negócios - Adoção de Gatos
+#  Diagrama de Negócios e de Atividades - Adoção de Gatos
 
 ##  Objetivo
 Modelar o processo de adoção de gatos por meio do aplicativo, detalhando o fluxo de ações entre os principais envolvidos: Adotante, Sistema e ONG.
