@@ -31,3 +31,7 @@ O aplicativo de adoção de gatos irá conectar adotantes a abrigos e voluntári
 - Como adotante, eu quero enviar mensagens para o abrigo ou voluntário, para esclarecer dúvidas sobre o gato antes da adoção.
 - Como abrigo, eu quero cadastrar novos gatos no sistema, para aumentar suas chances de adoção.
 - Como usuário, eu quero receber notificações sobre novos gatos disponíveis, para não perder oportunidades de adoção.
+
+
+#  Diagrama de Negócios e de Atividades 
+
