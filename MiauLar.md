@@ -34,4 +34,11 @@ O aplicativo de adoção de gatos irá conectar adotantes a abrigos e voluntári
 
 
 #  Diagrama de Negócios e de Atividades 
+##  Objetivo
+Modelar o processo de adoção de gatos detalhando o fluxo de ações entre os principais envolvidos: Adotante e ONG.
 
+### 📌 Diagrama de Negócio
+![Captura de tela 2025-06-09 200102](https://github.com/user-attachments/assets/8af611ec-46d7-457f-8263-a1b4d5b43979)
+
+### 📌 Diagrama de Atividades
+![Captura de tela 2025-06-09 195507](https://github.com/user-attachments/assets/c8ef49a7-3f6e-443a-a725-5b2d132354d6)
